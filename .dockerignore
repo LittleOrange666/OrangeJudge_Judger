@@ -1,0 +1,14 @@
+# keep the build context to what the Dockerfile copies
+.git
+.idea
+runtimes
+tmp
+test
+sandbox
+*.tar.bz2
+*.tgz
+Judger/.git
+Judger/build
+Judger/output
+**/__pycache__
+**/*.pyc
